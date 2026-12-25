@@ -531,16 +531,16 @@ export const FOOTER_COLUMNS = {
 
 export const TEAM_MEMBERS = [
   {
-    name: 'Dr. Tunde Adeyemi',
+    name: 'Dr. Joan Torkwase Kasso',
     role: 'Co-Founder & Chief Executive Officer',
     bio: 'Leads MotiveOS product architecture and physical AI direction, with deep experience in autonomous mobile robotics and real-time control systems.',
-    imageKey: 'tunde',
+    imageKey: 'chidinma',
   },
   {
-    name: 'Chidinma Okafor',
+    name: 'Tunde Adeyemi',
     role: 'Co-Founder & Chief Technology Officer',
     bio: 'Architects the core perception and sensor-fusion pipeline, focusing on reliable multi-modal scene understanding in dynamic industrial environments.',
-    imageKey: 'chidinma',
+    imageKey: 'tunde',
   },
   {
     name: 'Ibrahim Musa',
