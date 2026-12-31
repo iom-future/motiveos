@@ -2,29 +2,195 @@
 <html lang="en" class="dark scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="apple-touch-icon" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="%BASE_URL%sitemap.xml" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="theme-color" content="#080B10" />
+
+    <!-- Primary SEO Meta Tags -->
     <title>MotiveOS | Intelligence for Autonomous Machines</title>
+    <meta name="title" content="MotiveOS | Intelligence for Autonomous Machines" />
     <meta
       name="description"
-      content="MotiveOS is building an intelligence platform for robotics, connecting perception, spatial understanding and decision-making to help machines adapt to the physical world."
+      content="MotiveOS connects perception, spatial intelligence, and planning into a unified robotics platform helping autonomous machines adapt to the physical world."
     />
+    <meta
+      name="keywords"
+      content="MotiveOS, robotics intelligence, autonomous machines, spatial intelligence, sensor fusion, robot perception, motion planning, ROS 2 integration, autonomous mobile robots, physical AI, robotics simulation, Calabar, Cross River State, Nigeria"
+    />
+    <meta name="author" content="MotiveOS" />
+    <meta name="application-name" content="MotiveOS" />
+
+    <!-- Web Crawler & Indexing Directives -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://iom-future.github.io/motiveos/" />
+
+    <!-- Regional & Geo SEO -->
+    <meta name="geo.region" content="NG-CR" />
+    <meta name="geo.placename" content="Calabar, Cross River State, Nigeria" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://iom-future.github.io/motiveos/" />
+    <meta property="og:locale" content="en_NG" />
     <meta property="og:title" content="MotiveOS | Intelligence for Autonomous Machines" />
     <meta
       property="og:description"
       content="Intelligence for Machines That Move. A modular intelligence and orchestration layer connecting perception, spatial understanding, planning, and execution."
     />
-    <meta property="og:type" content="website" />
-    <meta name="theme-color" content="#080B10" />
+    <meta property="og:site_name" content="MotiveOS" />
+    <meta property="og:image" content="https://iom-future.github.io/motiveos/og-preview.svg" />
+    <meta property="og:image:alt" content="MotiveOS — Intelligence Platform for Autonomous Machines" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://iom-future.github.io/motiveos/" />
+    <meta name="twitter:title" content="MotiveOS | Intelligence for Autonomous Machines" />
+    <meta
+      name="twitter:description"
+      content="Intelligence for Machines That Move. Modular perception, spatial intelligence, and planning for autonomous machines."
+    />
+    <meta name="twitter:image" content="https://iom-future.github.io/motiveos/og-preview.svg" />
+    <meta name="twitter:image:alt" content="MotiveOS — Intelligence Platform for Autonomous Machines" />
+
+    <!-- Google Fonts DNS Prefetch & Preconnect -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Schema.org Structured Data (Organization, WebSite, SoftwareApplication, FAQPage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://iom-future.github.io/motiveos/#organization",
+            "name": "MotiveOS",
+            "url": "https://iom-future.github.io/motiveos/",
+            "logo": "https://iom-future.github.io/motiveos/favicon.svg",
+            "slogan": "Intelligence for Machines That Move.",
+            "description": "Robotics intelligence platform connecting perception, environmental understanding, planning, and autonomous execution for machines operating in the physical world.",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "8 Marian Road, State Housing Estate",
+              "addressLocality": "Calabar",
+              "addressRegion": "Cross River State",
+              "postalCode": "540222",
+              "addressCountry": "NG"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://iom-future.github.io/motiveos/#website",
+            "url": "https://iom-future.github.io/motiveos/",
+            "name": "MotiveOS",
+            "description": "Intelligence for Machines That Move. Modular perception, spatial understanding, and decision-making for autonomous machines.",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://iom-future.github.io/motiveos/#organization"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "MotiveOS",
+            "url": "https://iom-future.github.io/motiveos/",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Linux, ROS 2, Web-based Simulation",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "description": "Early Access Robotics Developer Programme"
+            },
+            "description": "MotiveOS connects perception, environmental understanding and decision-making into a unified intelligence layer, helping developers build robots that can understand their surroundings and adapt to the real world.",
+            "creator": {
+              "@id": "https://iom-future.github.io/motiveos/#organization"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is MotiveOS?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "MotiveOS is a proposed robotics intelligence platform designed to help developers build autonomous systems that perceive, understand and respond to physical environments."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is MotiveOS a robotic operating system?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The product is envisioned as an intelligence and orchestration layer for robotics. It is not intended to replace established robotics operating systems or middleware. Its role is to complement existing infrastructure."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What types of robots can use MotiveOS?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The initial product direction focuses on autonomous mobile robots and research systems. The longer-term platform could support a wider range of robotic applications."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does MotiveOS require specific hardware?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The platform is intended to support modular hardware integrations. Actual supported sensors and robotic platforms will depend on the available integrations."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does MotiveOS support simulation?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Simulation is an important part of the product vision, allowing developers to test robotic behaviours in controlled environments before deployment."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Who should use MotiveOS?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Robotics developers, research laboratories, robotics startups, industrial automation teams and hardware manufacturers."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can developers integrate MotiveOS into existing projects?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The platform is intended to provide modular interfaces and developer tools for integrating robotics intelligence into existing systems."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="bg-[#080B10] text-[#F4F7FA] antialiased selection:bg-[#55B8FF]/25 selection:text-[#F4F7FA]">
     <div id="root"></div>
+    <noscript>
+      <div style="max-width: 720px; margin: 40px auto; padding: 24px; font-family: sans-serif; color: #F4F7FA; background-color: #080B10;">
+        <h1>MotiveOS — Intelligence for Autonomous Machines</h1>
+        <p>Intelligence for Machines That Move. MotiveOS connects perception, environmental understanding, and decision-making into a unified intelligence layer for autonomous robots and physical AI systems.</p>
+        <p>Address: 8 Marian Road, State Housing Estate, Calabar, Cross River State, 540222, Nigeria.</p>
+        <p>Please enable JavaScript to explore the interactive MotiveOS platform and architecture demonstrations.</p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

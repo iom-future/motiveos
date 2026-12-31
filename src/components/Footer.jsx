@@ -1,5 +1,5 @@
-import { ArrowRight } from 'lucide-react'
-import { FOOTER_COLUMNS } from '../data/content'
+import { ArrowRight, MapPin } from 'lucide-react'
+import { FOOTER_COLUMNS, OFFICE_ADDRESS } from '../data/content'
 import { Logo } from './Logo'
 
 export function Footer() {
@@ -56,6 +56,13 @@ export function Footer() {
                 Building the intelligence layer for autonomous machines that
                 understand, adapt and act in the physical world.
               </p>
+              <address className="not-italic flex items-start gap-2.5 pt-1 text-xs text-[#93A1B0] max-w-xs leading-relaxed">
+                <MapPin
+                  className="h-4 w-4 text-[#55B8FF] shrink-0 mt-0.5"
+                  aria-hidden="true"
+                />
+                <span>{OFFICE_ADDRESS.formatted}</span>
+              </address>
             </div>
 
             <div className="lg:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-8">

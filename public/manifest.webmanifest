@@ -1,0 +1,16 @@
+{
+  "name": "MotiveOS | Intelligence for Autonomous Machines",
+  "short_name": "MotiveOS",
+  "description": "A modular robotics intelligence platform connecting perception, spatial understanding, planning, and execution for autonomous machines.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080B10",
+  "theme_color": "#080B10",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

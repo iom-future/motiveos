@@ -502,6 +502,18 @@ export const FAQ_ITEMS = [
   },
 ]
 
+export const OFFICE_ADDRESS = {
+  street: '8 Marian Road, State Housing Estate',
+  city: 'Calabar',
+  state: 'Cross River State',
+  postalCode: '540222',
+  country: 'Nigeria',
+  countryCode: 'NG',
+  geoRegion: 'NG-CR',
+  formatted:
+    '8 Marian Road, State Housing Estate, Calabar, Cross River State, 540222, Nigeria',
+}
+
 export const FOOTER_COLUMNS = {
   Platform: [
     { label: 'Overview', href: '#platform' },

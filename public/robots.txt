@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://iom-future.github.io/motiveos/sitemap.xml
